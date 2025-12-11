@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I'm figuring out how to offer badges for STRUDEL.
 
 <!--
 **jlcohoon/jlcohoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Static Badge](https://img.shields.io/badge/STRUDEL%20contributor-8f33ff?style=for-the-badge)
+![test](https://strudel.science/static/9ffe25f0fd7ac9b44969cdd1bd75275d/5ded1/strudel-logo-transp.png)
