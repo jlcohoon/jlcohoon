@@ -1,4 +1,4 @@
-## Hi there 👋 I'm figuring out how to offer badges for STRUDEL.
+## Hi there 👋 
 
 <!--
 **jlcohoon/jlcohoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Static Badge](https://img.shields.io/badge/STRUDEL%20contributor-8f33ff?style=for-the-badge)
+
 
